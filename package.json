@@ -163,7 +163,7 @@
     "semver": "^7.5.2",
     "sql-formatter": "^15.3.0",
     "stream-chain": "^2.2.4",
-    "stream-json": "^1.7.3",
+    "stream-json": "^3.0.0",
     "superstatic": "^10.0.0",
     "tar": "^7.5.11",
     "tcp-port-used": "^1.0.2",
