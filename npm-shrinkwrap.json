@@ -31,7 +31,7 @@
         "cors": "^2.8.5",
         "cross-env": "^7.0.3",
         "cross-spawn": "^7.0.5",
-        "csv-parse": "^5.0.4",
+        "csv-parse": "^7.0.0",
         "exegesis": "^4.2.0",
         "exegesis-express": "^4.0.0",
         "express": "^4.16.4",
@@ -8589,9 +8589,9 @@
       "dev": true
     },
     "node_modules/csv-parse": {
-      "version": "5.0.4",
-      "resolved": "https://registry.npmjs.org/csv-parse/-/csv-parse-5.0.4.tgz",
-      "integrity": "sha512-5AIdl8l6n3iYQYxan5djB5eKDa+vBnhfWZtRpJTcrETWfVLYN0WSj3L9RwvgYt+psoO77juUr8TG8qpfGZifVQ=="
+      "version": "7.0.3",
+      "resolved": "https://registry.npmjs.org/csv-parse/-/csv-parse-7.0.3.tgz",
+      "integrity": "sha512-YFd3QM/yo17vH91L1IOZuvl09zM0zEEtdfTcOCKWcMdM++MNaQSyp09slXyFCLaPXvHstQFx/xC8myiFHSMUvw=="
     },
     "node_modules/data-uri-to-buffer": {
       "version": "6.0.2",
@@ -26254,7 +26254,7 @@
       "resolved": "https://registry.npmjs.org/ajv-formats/-/ajv-formats-3.0.1.tgz",
       "integrity": "sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==",
       "requires": {
-        "ajv": "^8.17.1"
+        "ajv": "^8.0.0"
       }
     },
     "ansi-align": {
@@ -28069,9 +28069,9 @@
       "dev": true
     },
     "csv-parse": {
-      "version": "5.0.4",
-      "resolved": "https://registry.npmjs.org/csv-parse/-/csv-parse-5.0.4.tgz",
-      "integrity": "sha512-5AIdl8l6n3iYQYxan5djB5eKDa+vBnhfWZtRpJTcrETWfVLYN0WSj3L9RwvgYt+psoO77juUr8TG8qpfGZifVQ=="
+      "version": "7.0.3",
+      "resolved": "https://registry.npmjs.org/csv-parse/-/csv-parse-7.0.3.tgz",
+      "integrity": "sha512-YFd3QM/yo17vH91L1IOZuvl09zM0zEEtdfTcOCKWcMdM++MNaQSyp09slXyFCLaPXvHstQFx/xC8myiFHSMUvw=="
     },
     "data-uri-to-buffer": {
       "version": "6.0.2",
