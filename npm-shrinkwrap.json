@@ -160,7 +160,7 @@
         "openapi3-ts": "^3.2.0",
         "prettier": "^3.2.4",
         "proxy": "^1.0.2",
-        "puppeteer": "^19.0.0",
+        "puppeteer": "19.11.1",
         "sinon": "^9.2.3",
         "sinon-chai": "^3.6.0",
         "source-map-support": "^0.5.9",
@@ -17777,7 +17777,7 @@
       "version": "19.11.1",
       "resolved": "https://registry.npmjs.org/puppeteer/-/puppeteer-19.11.1.tgz",
       "integrity": "sha512-39olGaX2djYUdhaQQHDZ0T0GwEp+5f9UB9HmEP0qHfdQHIq0xGQZuAZ5TLnJIc/88SrPLpEflPC+xUqOTv3c5g==",
-      "deprecated": "< 22.5.0 is no longer supported",
+      "deprecated": "< 24.15.0 is no longer supported",
       "dev": true,
       "hasInstallScript": true,
       "dependencies": {
@@ -26254,7 +26254,7 @@
       "resolved": "https://registry.npmjs.org/ajv-formats/-/ajv-formats-3.0.1.tgz",
       "integrity": "sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==",
       "requires": {
-        "ajv": "^8.17.1"
+        "ajv": "^8.0.0"
       }
     },
     "ansi-align": {
